@@ -1,0 +1,25 @@
+# IDE
+.idea/
+.vscode/
+
+# Java / Spring Boot
+target/
+*.log
+*.class
+*.jar
+
+# React
+node_modules/
+build/
+
+# Python
+__pycache__/
+venv/
+*.pyc
+
+# Environment variables
+.env
+
+# OS
+.DS_Store
+Thumbs.db
